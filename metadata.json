@@ -1,0 +1,6 @@
+{
+  "name": "TuQang Race 3D",
+  "description": "Game konstruksi 3D real-time bertema tukang perantau di Jakarta: rebut proyek di Rumah Lelang, potong dan las baja ringan di Bengkel Las, jual-beli di Pasar Besi, dan bangun struktur geometri sebelum waktu habis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
